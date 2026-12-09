@@ -90,9 +90,19 @@
   "market": "us"
  },
  {
+  "file": "2026-12-09_collabs.json",
+  "date": "2026-12-09",
+  "market": "collabs"
+ },
+ {
   "file": "2026-12-09_in_blinkit.json",
   "date": "2026-12-09",
   "market": "in_blinkit"
+ },
+ {
+  "file": "2026-12-09_in_blinkit_themes.json",
+  "date": "2026-12-09",
+  "market": "in_blinkit_themes"
  },
  {
   "file": "2026-12-09_in_nykaa.json",
