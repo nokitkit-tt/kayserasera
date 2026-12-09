@@ -88,5 +88,20 @@
   "file": "2026-12-02_us.json",
   "date": "2026-12-02",
   "market": "us"
+ },
+ {
+  "file": "2026-12-09_in_nykaa.json",
+  "date": "2026-12-09",
+  "market": "in_nykaa"
+ },
+ {
+  "file": "2026-12-09_kr.json",
+  "date": "2026-12-09",
+  "market": "kr"
+ },
+ {
+  "file": "2026-12-09_news.json",
+  "date": "2026-12-09",
+  "market": "news"
  }
 ]
