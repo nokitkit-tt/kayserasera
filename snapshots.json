@@ -133,5 +133,35 @@
   "file": "2026-12-09_us.json",
   "date": "2026-12-09",
   "market": "us"
+ },
+ {
+  "file": "2026-12-16_collabs.json",
+  "date": "2026-12-16",
+  "market": "collabs"
+ },
+ {
+  "file": "2026-12-16_in_blinkit.json",
+  "date": "2026-12-16",
+  "market": "in_blinkit"
+ },
+ {
+  "file": "2026-12-16_in_blinkit_themes.json",
+  "date": "2026-12-16",
+  "market": "in_blinkit_themes"
+ },
+ {
+  "file": "2026-12-16_in_nykaa.json",
+  "date": "2026-12-16",
+  "market": "in_nykaa"
+ },
+ {
+  "file": "2026-12-16_kr.json",
+  "date": "2026-12-16",
+  "market": "kr"
+ },
+ {
+  "file": "2026-12-16_news.json",
+  "date": "2026-12-16",
+  "market": "news"
  }
 ]
