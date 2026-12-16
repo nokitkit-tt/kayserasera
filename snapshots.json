@@ -140,6 +140,11 @@
   "market": "collabs"
  },
  {
+  "file": "2026-12-16_in_amazon.json",
+  "date": "2026-12-16",
+  "market": "in_amazon"
+ },
+ {
   "file": "2026-12-16_in_blinkit.json",
   "date": "2026-12-16",
   "market": "in_blinkit"
@@ -163,5 +168,15 @@
   "file": "2026-12-16_news.json",
   "date": "2026-12-16",
   "market": "news"
+ },
+ {
+  "file": "2026-12-16_uk.json",
+  "date": "2026-12-16",
+  "market": "uk"
+ },
+ {
+  "file": "2026-12-16_us.json",
+  "date": "2026-12-16",
+  "market": "us"
  }
 ]
