@@ -240,6 +240,11 @@
   "market": "in_blinkit"
  },
  {
+  "file": "2026-12-30_in_blinkit_cities.json",
+  "date": "2026-12-30",
+  "market": "in_blinkit_cities"
+ },
+ {
   "file": "2026-12-30_in_blinkit_themes.json",
   "date": "2026-12-30",
   "market": "in_blinkit_themes"
